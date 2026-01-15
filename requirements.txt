@@ -1,0 +1,14 @@
+python-dotenv==1.0.1
+requests==2.32.3
+google-api-python-client==2.149.0
+google-auth==2.35.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.1
+gspread==6.1.4
+pdfminer.six==20240706
+PyPDF2==3.0.1
+tenacity==9.0.0
+loguru==0.7.2
+typing-extensions==4.12.2
+
+
